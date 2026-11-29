@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:18:38.815802+00:00",
+  "generated_at": "2026-11-29T17:24:15.649681+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -20,9 +20,9 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 4,
-  "total_count": 4991,
-  "latest_day": "2026-11-28",
+  "count": 7,
+  "total_count": 4999,
+  "latest_day": "2026-11-29",
   "categories": [
     "1. svetová vojna",
     "17. november",
@@ -330,6 +330,7 @@
     "Peter Pellegrini",
     "Peter Tóth",
     "Peter Žiga",
+    "Petr Fiala",
     "Petr Pavel",
     "Petra Vlhová",
     "Plyn",
@@ -529,6 +530,7 @@
     "Životy žien"
   ],
   "published_days": [
+    "2026-11-29",
     "2026-11-28",
     "2026-11-27",
     "2026-11-26",
@@ -768,67 +770,110 @@
   ],
   "articles": [
     {
-      "title": "Deväťtisíc nových susedov na Pasienkoch: kto zaplatí školu a kam presunú futbalistov, zatiaľ nikto nevie",
-      "url": "https://dennikn.sk/5720091/devattisic-novych-susedov-na-pasienkoch-kto-zaplati-skolu-a-kam-presunu-futbalistov-zatial-nikto-nevie/",
-      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5720091-1.mp3",
-      "published": "2026-11-28T13:11:27+00:00",
-      "published_day": "2026-11-28",
+      "title": "Bývalý český premiér Fiala: Fico už prekonal Orbána",
+      "url": "https://dennikn.sk/5719674/byvaly-cesky-premier-fiala-fico-uz-prekonal-orbana/",
+      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5719674-1.mp3",
+      "published": "2026-11-29T17:00:00+00:00",
+      "published_day": "2026-11-29",
       "categories": [
         "Slovensko",
+        "Svet",
+        "Andrej Babiš",
+        "Ficova vláda",
+        "Petr Fiala",
+        "Robert Fico",
+        "Viktor Orbán",
+        "Vojna na Ukrajine"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-11-29T17:23:03.542066+00:00",
+      "last_seen": "2026-11-29T17:23:03.542066+00:00"
+    },
+    {
+      "title": "Čo sa vracia v listoch",
+      "url": "https://dennikn.sk/5722652/co-sa-vracia-v-listoch/",
+      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5722652-1.mp3",
+      "published": "2026-11-29T14:04:38+00:00",
+      "published_day": "2026-11-29",
+      "categories": [
+        "Komentáre",
+        "Knihy"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-11-29T17:23:03.542066+00:00",
+      "last_seen": "2026-11-29T17:23:03.542066+00:00"
+    },
+    {
+      "title": "V bratislavskej zoo teraz vidíte vlky či rysy, zima vyhovuje pandám aj zubrom",
+      "url": "https://dennikn.sk/5721036/v-bratislavskej-zoo-teraz-vidite-vlky-ci-rysy-zima-vyhovuje-pandam-aj-zubrom/",
+      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5721036-1.mp3",
+      "published": "2026-11-29T13:39:42+00:00",
+      "published_day": "2026-11-29",
+      "categories": [
+        "Slovensko",
+        "Veda",
         "Bratislava",
-        "Developeri v Bratislave"
+        "Ochrana prírody"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-11-28T17:18:09.417455+00:00",
-      "last_seen": "2026-11-28T17:18:09.417455+00:00"
+      "first_seen": "2026-11-29T17:23:03.542066+00:00",
+      "last_seen": "2026-11-29T17:23:03.542066+00:00"
     },
     {
-      "title": "Naháňali sme bigfoota a rozprávali sa s konšpirátorom, ktorý veril, že zem je dutá, hovoria hráči o GTA 6",
-      "url": "https://dennikn.sk/5720277/nahanali-sme-bigfoota-a-rozpravali-sa-s-konspiratorom-ktory-veril-ze-zem-je-duta-hovoria-hraci-o-gta-6/",
-      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5720277-1.mp3",
-      "published": "2026-11-28T09:45:53+00:00",
-      "published_day": "2026-11-28",
-      "categories": [
-        "Slovensko",
-        "Gaming"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-11-28T17:18:09.417455+00:00",
-      "last_seen": "2026-11-28T17:18:09.417455+00:00"
-    },
-    {
-      "title": "Ráno s NHL: Slafkovský má najhoršiu známku, Černák nové schopnosti. Tri vety ku každému tímu po štvrtine sezóny",
-      "url": "https://dennikn.sk/5720717/rano-s-nhl-slafkovsky-ma-najhorsiu-znamku-cernak-nove-schopnosti-tri-vety-ku-kazdemu-timu-po-stvrtine-sezony/",
-      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5720717-1.mp3",
-      "published": "2026-11-28T07:00:10+00:00",
-      "published_day": "2026-11-28",
-      "categories": [
-        "Šport a pohyb",
-        "Hokej",
-        "Juraj Slafkovský",
-        "NHL",
-        "Ráno s NHL",
-        "Šimon Nemec"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-11-28T17:18:09.417455+00:00",
-      "last_seen": "2026-11-28T17:18:09.417455+00:00"
-    },
-    {
-      "title": "Marián Leško: Je to zoskupenie vagabundov, zo svojej ministerskej pozície chcú vyťažiť čo najviac",
-      "url": "https://dennikn.sk/5720932/marian-lesko-je-to-zoskupenie-vagabundov-zo-svojej-ministerskej-pozicie-chcu-vytazit-co-najviac/",
-      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5720932-1.mp3",
-      "published": "2026-11-28T06:08:33+00:00",
-      "published_day": "2026-11-28",
+      "title": "Močková, Jánošová: Divadlá zomkla kríza, aj novinka Postsedliaci je fantastickou odpoveďou",
+      "url": "https://dennikn.sk/5722539/mockova-janosova-divadla-zomkla-kriza-aj-novinka-postsedliaci-je-fantastickou-odpovedou/",
+      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5722539-1.mp3",
+      "published": "2026-11-29T13:25:38+00:00",
+      "published_day": "2026-11-29",
       "categories": [
         "Audio N",
-        "Slovensko",
-        "Parlamentné voľby 2027",
+        "Kultúra",
         "V redakcii"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-11-28T17:18:09.417455+00:00",
-      "last_seen": "2026-11-28T17:18:09.417455+00:00"
+      "first_seen": "2026-11-29T17:23:03.542066+00:00",
+      "last_seen": "2026-11-29T17:23:03.542066+00:00"
+    },
+    {
+      "title": "Malá špiritistická seansa v pohodlí vášho domova",
+      "url": "https://dennikn.sk/5722561/mala-spiritisticka-seansa-v-pohodli-vasho-domova/",
+      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5722561-1.mp3",
+      "published": "2026-11-29T12:48:21+00:00",
+      "published_day": "2026-11-29",
+      "categories": [
+        "Komentáre",
+        "Filozofické otázky"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-11-29T17:23:03.542066+00:00",
+      "last_seen": "2026-11-29T17:23:03.542066+00:00"
+    },
+    {
+      "title": "Nedôstojné fungovanie a prežívanie Národnej rady odporuje jej nezastupiteľnému poslaniu",
+      "url": "https://dennikn.sk/5722512/nedostojne-fungovanie-a-prezivanie-narodnej-rady-odporuje-jej-nezastupitelnemu-poslaniu/",
+      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5722512-1.mp3",
+      "published": "2026-11-29T12:23:08+00:00",
+      "published_day": "2026-11-29",
+      "categories": [
+        "Komentáre"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-11-29T17:23:03.542066+00:00",
+      "last_seen": "2026-11-29T17:23:03.542066+00:00"
+    },
+    {
+      "title": "Cena, ktorá zaváži",
+      "url": "https://dennikn.sk/5722430/cena-ktora-zavazi/",
+      "mp3_url": "https://a-static.projektn.sk/2026/11/neural-audio-elevenlabs-5722430-1.mp3",
+      "published": "2026-11-29T10:35:52+00:00",
+      "published_day": "2026-11-29",
+      "categories": [
+        "Komentáre",
+        "Dnes píše"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-11-29T17:23:03.542066+00:00",
+      "last_seen": "2026-11-29T17:23:03.542066+00:00"
     }
   ]
 }
