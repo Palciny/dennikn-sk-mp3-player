@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:40:36.420266+00:00",
+  "generated_at": "2026-12-05T17:41:49.659846+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,9 +22,9 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 5123,
-  "total_count": 5123,
-  "latest_day": "2026-12-04",
+  "count": 5136,
+  "total_count": 5136,
+  "latest_day": "2026-12-05",
   "categories": [
     "1. svetová vojna",
     "17. november",
@@ -542,6 +542,7 @@
     "Životy žien"
   ],
   "published_days": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -787,6 +788,215 @@
   ],
   "articles": [
     {
+      "title": "High 5ive: Pán Lynch, mohli by ste sa, prosím, odfotiť?",
+      "url": "https://dennikn.sk/5764907/high-5ive-pan-lynch-mohli-by-ste-sa-prosim-odfotit/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5764907-1.mp3",
+      "published": "2026-12-05T17:22:13+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Kultúra",
+        "High 5ive"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Soňa Szomolányi – skutočná demokratka hlavou i srdcom",
+      "url": "https://dennikn.sk/5765094/sona-szomolanyi-skutocna-demokratka-hlavou-i-srdcom/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765094-1.mp3",
+      "published": "2026-12-05T13:42:17+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Komentáre"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Slovensko sa ocitlo v prvej dvadsiatke rebríčka OSN o prírode. Ornitológ by k výsledku pridal číslo, ktoré v ňom chýba",
+      "url": "https://dennikn.sk/5733879/slovensko-sa-ocitlo-v-prvej-dvadsiatke-rebricka-osn-o-prirode-ornitolog-by-k-vysledku-pridal-cislo-ktore-v-nom-chyba/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5733879-1.mp3",
+      "published": "2026-12-05T11:05:38+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Slovensko",
+        "Svet",
+        "Ochrana prírody"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Za banálny nacionalizmus, „primitívny parlamentarizmus“ ani naivnú revoltu neumriem",
+      "url": "https://dennikn.sk/5729276/za-banalny-nacionalizmus-primitivny-parlamentarizmus-ani-naivnu-revoltu-neumriem/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5729276-1.mp3",
+      "published": "2026-12-05T10:22:14+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Komentáre"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Kremeľ z fiktívneho rozhovoru lídrov Británie a Francúzska spravil medzinárodnú kauzu. Čo tým sleduje?",
+      "url": "https://dennikn.sk/5764723/kremel-z-fiktivneho-rozhovoru-lidrov-britanie-a-francuzska-spravil-medzinarodnu-kauzu-co-tym-sleduje/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5764723-1.mp3",
+      "published": "2026-12-05T09:39:46+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Svet",
+        "Hoaxy a propaganda",
+        "Vladimir Putin",
+        "Vojna na Ukrajine"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Slováci neprestali investovať ani v neistom roku, no nakupovali draho a predávali lacno",
+      "url": "https://dennikn.sk/5734290/slovaci-neprestali-investovat-ani-v-neistom-roku-no-nakupovali-draho-a-predavali-lacno/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5734290-1.mp3",
+      "published": "2026-12-05T09:03:57+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Ekonomika",
+        "Slovensko",
+        "Investovanie a úvery"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Mikloš, Kobzová, Ondrejcsák, Tóda: V Bruseli sú radi, že Fico odchádza zo samitov skôr",
+      "url": "https://dennikn.sk/5731231/miklos-kobzova-ondrejcsak-toda-v-bruseli-su-radi-ze-fico-odchadza-zo-samitov-skor/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5731231-1.mp3",
+      "published": "2026-12-05T07:00:00+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Audio N",
+        "Slovensko",
+        "Donald Trump",
+        "Ficova vláda",
+        "Péter Magyar",
+        "Robert Fico",
+        "Vojna na Ukrajine",
+        "Volodymyr Zelenskyj"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Deťom rozdával cukríky a chudobným peniaze. Česi svojho posledného korunovaného kráľa Ferdinanda I. milovali",
+      "url": "https://dennikn.sk/5733592/detom-rozdaval-cukriky-a-chudobnym-peniaze-cesi-svojho-posledneho-korunovaneho-krala-ferdinanda-i-milovali/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5733592-1.mp3",
+      "published": "2026-12-05T07:00:00+00:00",
+      "published_day": "2026-12-05",
+      "categories": [
+        "Svet",
+        "Česko",
+        "História"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Streicher o ME v hádzanej na Slovensku: Aj ja som videl len jeden bilbord, ale to neznamená, že sa spravilo málo",
+      "url": "https://dennikn.sk/5732610/streicher-o-me-v-hadzanej-na-slovensku-aj-ja-som-videl-len-jeden-bilbord-ale-to-neznamena-ze-sa-spravilo-malo/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5732610-1.mp3",
+      "published": "2026-12-04T21:30:18+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Šport a pohyb",
+        "Bratislava",
+        "Hádzaná",
+        "Mladí",
+        "Rozhovory"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Newsfilter: Vážení občania, pozrite sa, ako sa tu máte dobre",
+      "url": "https://dennikn.sk/5764218/newsfilter-vazeni-obcania-pozrite-sa-ako-sa-tu-mate-dobre/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5764218-1.mp3",
+      "published": "2026-12-04T19:21:54+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Audio N",
+        "Komentáre",
+        "Ficova vláda",
+        "Maďarská aliancia",
+        "Newsfilter",
+        "Progresívne Slovensko",
+        "Republika",
+        "Robert Fico"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Filozofka Erica Benner: S ľuďmi z opačného tábora treba hovoriť. Keď sa navzájom démonizujeme, je to koniec demokracie",
+      "url": "https://dennikn.sk/5732122/filozofka-erica-benner-s-ludmi-z-opacneho-tabora-treba-hovorit-ked-sa-navzajom-demonizujeme-je-to-koniec-demokracie/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5732122-1.mp3",
+      "published": "2026-12-04T18:13:39+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Svet",
+        "Poľsko",
+        "Rozhovory",
+        "USA"
+      ],
+      "feed_url": "https://dennikn.sk/svet/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "Dve cesty, ako sa vrátiť k čítaniu kníh namiesto pozerania do mobilu (Víkend bez politiky)",
+      "url": "https://dennikn.sk/5733502/dve-cesty-ako-sa-vratit-k-citaniu-knih-namiesto-pozerania-do-mobilu-vikend-bez-politiky/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5733502-1.mp3",
+      "published": "2026-12-04T17:41:15+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Rodina a vzťahy",
+        "Knihy",
+        "Víkend bez politiky",
+        "Životy mužov",
+        "Životy žien"
+      ],
+      "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
+      "title": "K prvým príznakom cukrovky nepatrí len smäd a časté močenie, ale aj mravenčenie v nohách, upozorňuje lekár",
+      "url": "https://dennikn.sk/5697791/diabetolog-jackuliak-cukrovka-nie-je-len-o-sladkom-moze-sa-rozvinut-aj-u-cloveka-ktory-cely-zivot-jedava-klobasu-s-chlebom/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5697791-1.mp3",
+      "published": "2026-12-04T17:39:36+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Slovensko",
+        "Veda",
+        "Zdravie",
+        "Cesta k zdraviu",
+        "Rozhovory",
+        "Zdravotníctvo"
+      ],
+      "feed_url": "https://dennikn.sk/slovensko/feed/",
+      "first_seen": "2026-12-05T17:41:11.219393+00:00",
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+    },
+    {
       "title": "S kým stráviť večnosť, čo desí rodičov a ako sa zrodí terorista (tipy, čo pozerať)",
       "url": "https://dennikn.sk/5734228/s-kym-stravit-vecnost-co-desi-rodicov-a-ako-sa-zrodi-terorista-tipy-co-pozerat/",
       "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5734228-1.mp3",
@@ -800,7 +1010,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Dubéci: Maďarská aliancia je súčasťou opozície",
@@ -815,7 +1025,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Vŕtanie mliečneho zuba bolí viac než trvalého, bez anestézie je to nemysliteľné, hovorí zubná lekárka Bačová Macáková",
@@ -835,7 +1045,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Graf dňa: Slovenskú ekonomiku v letnej sezóne prekvapivo brzdili aj služby",
@@ -850,7 +1060,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Rodina partizána žiada od protifašistických bojovníkov ospravedlnenie za Sujov diplom s podpisom zosnulého otca",
@@ -866,7 +1076,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Slovenskú rodinu traumatizovali nečakane sa zatvárajúce dvere a rozbiehajúci sa vlak v Maďarsku",
@@ -881,7 +1091,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Zverejnili ceny energií na rok 2027, vysvetľujeme ich pre všetky skupiny odberateľov",
@@ -896,7 +1106,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Počuli ste o Meliske, Šarlote a Patrikovi? (udalosti týždňa)",
@@ -910,7 +1120,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Hydinársky úkaz spod Tatier. Podnik s morkami zarába ako špičková IT firma či výrobca liekov",
@@ -926,7 +1136,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Cena kakaa rástla rýchlejšie než akcie Nvidie. Sadenice v Ghane rýchlo ničia zlatokopovia aj plesne",
@@ -940,7 +1150,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Deti bolo ťažké oddeliť z náručia matiek. Babyn Jar na okraji Kyjiva je symbolom „holokaustu guľkami“",
@@ -953,7 +1163,7 @@
       ],
       "feed_url": "https://dennikn.sk/svet/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Kto, ak nie ja, sa zastane tínedžera v autobuse?",
@@ -971,7 +1181,7 @@
       ],
       "feed_url": "https://dennikn.sk/komentare/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Vývoj bojov (1744. deň): Ukrajinci našli vzorec, ako postupovať v smrtiacej zóne. Problém je, že to nedokáže každá jednotka",
@@ -987,7 +1197,7 @@
       ],
       "feed_url": "https://dennikn.sk/svet/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Vedkyňa, ktorá skúmala nepokoje počas cholerových povstaní: Huckať proti sebe ľudí v zraniteľných časoch je nebezpečná hra s ohňom",
@@ -1009,7 +1219,7 @@
       ],
       "feed_url": "https://dennikn.sk/zdravie/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Trumpov svet (686. deň): Ťažký týždeň Jensena Huanga. Prišiel sa obhájiť, odišiel s hrozbou trestného stíhania a rozvírením ďalších špekulácií",
@@ -1027,7 +1237,7 @@
       ],
       "feed_url": "https://dennikn.sk/svet/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "O pocite hanby a prečo niektorým politikom viditeľne chýba",
@@ -1040,7 +1250,7 @@
       ],
       "feed_url": "https://dennikn.sk/komentare/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Album, ktorý túžil nahrať, vznikol až po jeho smrti. Springsteen, Waits, Hansard a ďalší pripravili poctu hrdému Írovi",
@@ -1055,7 +1265,7 @@
       ],
       "feed_url": "https://dennikn.sk/kultura/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Knihy roka: čo odporúčajú čítať Breiner, Haugová, Štrasser, Vallová a ďalší (2. diel ankety)",
@@ -1069,7 +1279,7 @@
       ],
       "feed_url": "https://dennikn.sk/kultura/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Rusi tam vyvíjali najdesivejšie zbrane. Čo vieme o jadrovom stredisku, kde zomrelo päť ľudí",
@@ -1084,7 +1294,7 @@
       ],
       "feed_url": "https://dennikn.sk/svet/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Týždeň v práve Rada Procházku: Vianočné ozdoby sa dajú používať celý rok",
@@ -1098,7 +1308,7 @@
       ],
       "feed_url": "https://dennikn.sk/komentare/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Roky sa trápila v bolestiach, vynechávala školu aj prácu. Endometriózu jej zistili až v Holandsku",
@@ -1121,7 +1331,7 @@
       ],
       "feed_url": "https://dennikn.sk/slovensko/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Dováža čínske autá na Slovensko: Číňania chcú dobyť európsky trh za päť rokov",
@@ -1140,7 +1350,7 @@
       ],
       "feed_url": "https://dennikn.sk/slovensko/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Prezidentka zväzu lekárov Orosová: Za objednanie na termín by sa malo platiť",
@@ -1192,7 +1402,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Ráno s NHL: Ako sa po konci Nemca zmenilo New Jersey? Preskupili sily a sú jeden z najlepších tímov",
@@ -1209,7 +1419,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Ficov kabinet posúva účet za neuskutočnenú konsolidáciu ďalšej vláde",
@@ -1224,7 +1434,7 @@
       ],
       "feed_url": "https://dennikn.sk/slovensko/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "November nečakane potešil. Fabriky oznámili toľko nových investícií ako už dávno nie",
@@ -1240,7 +1450,7 @@
       ],
       "feed_url": "https://dennikn.sk/ekonomika/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Ekonomický newsfilter: Energetická kríza znova naštartovala slovenské fabriky na tepelné čerpadlá",
@@ -1258,7 +1468,7 @@
       ],
       "feed_url": "https://dennikn.sk/svet/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Korupčný newsfilter: Michal Žeňuch je hanbou prokuratúry, ukázalo Žilinkovo rozhodnutie",
@@ -1273,7 +1483,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Starosta ukrajinského Slavutyča: Na začiatku vojny ma Rusi zajali. Keď zistili, kto som, vojak so samopalom si chcel urobiť spoločnú fotku",
@@ -1302,7 +1512,7 @@
       ],
       "feed_url": "https://dennikn.sk/slovensko/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Lindtner chcel proti Čurillovi použiť Donio a médiá. Zatiaľ to nevychádza, Gašpar bude vysvetľovať svoje výroky",
@@ -1342,7 +1552,7 @@
       ],
       "feed_url": "https://dennikn.sk/komentare/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Fico zo zlého stavu verejných financií obviňuje politických súperov. Šance na zníženie dlhu premárnili jeho vlády",
@@ -1359,7 +1569,7 @@
       ],
       "feed_url": "https://dennikn.sk/ekonomika/feed/",
       "first_seen": "2026-12-04T17:39:40.031315+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Deti v Gaze sa učia v stanoch pod hrozbou náletov. Podľa izraelskej organizácie armáda zničila takmer 98 percent škôl",
@@ -1407,7 +1617,7 @@
       ],
       "feed_url": "https://dennikn.sk/veda/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Než sa loď potopila, kapitán stihol poslať slovenskej manželke posledné video. Reportáž NY Times o dramatickej záchrane islandských námorníkov",
@@ -1542,7 +1752,7 @@
       ],
       "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Už v útlom veku som pochopil, že ľudia ako ja nie sú vítaní, hovorí hudobník John Grant",
@@ -1560,7 +1770,7 @@
       ],
       "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
       "first_seen": "2026-12-04T08:13:20.026619+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Marta Goebbels, jej queer milenec a manžel nacista",
@@ -1575,7 +1785,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Účinnosť zrušenia trestného činu tzv. prikrmovania treba pozastaviť, zabráni to hrozbe značnej hospodárskej škody",
@@ -1682,7 +1892,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Chovan môže za platby zo služobnej karty skončiť vo väzení. Bývalý šéf NAKA vysvetlil, ako bude polícia postupovať",
@@ -1716,7 +1926,7 @@
       ],
       "feed_url": "https://dennikn.sk/sport/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Newsfilter: Fico sa ďalšou hanebnosťou snaží postarať o seba a svojich ľudí",
@@ -1788,7 +1998,7 @@
       ],
       "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Autor románu o českom behu: Kratochvílovú chápem, ale priznanie by ma potešilo. Aj k dnešným rekordom som skeptický",
@@ -1806,7 +2016,7 @@
       ],
       "feed_url": "https://dennikn.sk/sport/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Súdna rada o slobode prejavu sudkyne Pamely Záleskej",
@@ -1839,7 +2049,7 @@
       ],
       "feed_url": "https://dennikn.sk/slovensko/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Zrušili prikrmovanie, Ferenčák sa zbaví stíhania. Rozhodol jeho hlas",
@@ -1895,7 +2105,7 @@
       ],
       "feed_url": "https://dennikn.sk/kultura/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Ťažké noci Luba Šošku: Jožo. Určite nie Claude. By sa jej chlapi v krčme smiali",
@@ -1946,7 +2156,7 @@
       ],
       "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Dve politické reality, jedna nervová sústava",
@@ -1991,7 +2201,7 @@
       ],
       "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Trumpov svet (684. deň): Je nádherný, potešil Trumpa koberec od lídra „Aberbajdžanu“. Chodiť však po ňom nechce",
@@ -2037,7 +2247,7 @@
       ],
       "feed_url": "https://dennikn.sk/sport/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Mojím detským snom bolo zobudiť sa ako dlhonohá blondína, hovorí Janette Maziniová Motlová a vyberá päť kníh o predsudkoch",
@@ -2057,7 +2267,7 @@
       ],
       "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
       "first_seen": "2026-12-03T10:55:00.011230+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Nedokážem byť v tichu so svojimi myšlienkami, radšej si pustím podcast. Je za tým strach zo samoty?",
@@ -2092,7 +2302,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-02T06:27:19.166284+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Je nám do plaču, vravia v Kolačkove o požiari, pri ktorom zomreli tri deti. Hrdinom noci je policajt, zabránil ešte väčšej tragédii",
@@ -2452,7 +2662,7 @@
       ],
       "feed_url": "https://dennikn.sk/sport/feed/",
       "first_seen": "2026-12-02T06:27:19.166284+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Je čas pracovať pre deti a nie snívať o heslách do kampane",
@@ -2769,7 +2979,7 @@
       ],
       "feed_url": "https://dennikn.sk/zdravie/feed/",
       "first_seen": "2026-11-30T21:53:43.025824+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Príhoda z lyžovania ukazuje Shiffrin v novej pozícii. Zmenila stratégiu, lebo nenašla súperku ako Vlhová",
@@ -2886,7 +3096,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-11-29T17:23:03.542066+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Močková, Jánošová: Divadlá zomkla kríza, aj novinka Postsedliaci je fantastickou odpoveďou",
@@ -3077,7 +3287,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-11-27T18:38:52.013195+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Šachu vládnu stroje už dávno. My šachisti preto môžeme inšpirovať ľudstvo, ako pracovať s AI",
@@ -3135,7 +3345,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-11-27T18:38:52.013195+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Smer priznáva, že imobilní Slováci v zahraničí už voliť nebudú",
@@ -3415,7 +3625,7 @@
       ],
       "feed_url": "https://dennikn.sk/zdravie/feed/",
       "first_seen": "2026-11-27T18:38:52.013195+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Svetový newsfilter: Putin obmenil vládu, premiér má slabšiu pozíciu. Ako čítať mocenské hry v Moskve",
@@ -3532,7 +3742,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-11-26T18:46:30.420107+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Znásilnenie v bratislavskom mestskom divadle: Proces Pelicot",
@@ -3602,7 +3812,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-11-26T18:46:30.420107+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Serhij Žadan: básne a veľa otázok",
@@ -3872,7 +4082,7 @@
       ],
       "feed_url": "https://dennikn.sk/svet/feed/",
       "first_seen": "2026-11-26T18:46:30.420107+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Čo číta Jana Šlinská: Japonský bestseller, kniha o popôrodnej depresii a príbeh o dospievaní v izolácii",
@@ -3926,7 +4136,7 @@
       ],
       "feed_url": "https://dennikn.sk/zdravie/feed/",
       "first_seen": "2026-11-26T18:46:30.420107+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Ráno s NHL: Nemcov rekord je príbehom, ako sa v Calgary našiel a ako si prvým gólom privolal šťastie",
@@ -3963,7 +4173,7 @@
       ],
       "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
       "first_seen": "2026-11-26T18:46:30.420107+00:00",
-      "last_seen": "2026-12-04T17:39:40.031315+00:00"
+      "last_seen": "2026-12-05T17:41:11.219393+00:00"
     },
     {
       "title": "Newsfilter: Migaľ tvrdí, že vie, ako vyzerá had",
