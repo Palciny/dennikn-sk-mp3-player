@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:41:49.659846+00:00",
+  "generated_at": "2026-12-06T17:37:19.796117+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,9 +22,9 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 8,
-  "total_count": 5136,
-  "latest_day": "2026-12-05",
+  "count": 9,
+  "total_count": 5145,
+  "latest_day": "2026-12-06",
   "categories": [
     "1. svetová vojna",
     "17. november",
@@ -542,6 +542,7 @@
     "Životy žien"
   ],
   "published_days": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-04",
     "2026-12-03",
@@ -788,125 +789,144 @@
   ],
   "articles": [
     {
-      "title": "High 5ive: Pán Lynch, mohli by ste sa, prosím, odfotiť?",
-      "url": "https://dennikn.sk/5764907/high-5ive-pan-lynch-mohli-by-ste-sa-prosim-odfotit/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5764907-1.mp3",
-      "published": "2026-12-05T17:22:13+00:00",
-      "published_day": "2026-12-05",
+      "title": "Týždňový newsfilter: Zúfalý Fico podceňuje dôchodcov a skúša trik, ktorý mu už raz nevyšiel",
+      "url": "https://dennikn.sk/5766126/tyzdnovy-newsfilter-zufaly-fico-podcenuje-dochodcov-a-skusa-trik-ktory-mu-uz-raz-nevysiel/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5766126-1.mp3",
+      "published": "2026-12-06T17:03:35+00:00",
+      "published_day": "2026-12-06",
       "categories": [
-        "Kultúra",
-        "High 5ive"
+        "Komentáre",
+        "Maroš Žilinka",
+        "Newsfilter",
+        "Robert Fico"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
     },
     {
-      "title": "Soňa Szomolányi – skutočná demokratka hlavou i srdcom",
-      "url": "https://dennikn.sk/5765094/sona-szomolanyi-skutocna-demokratka-hlavou-i-srdcom/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765094-1.mp3",
-      "published": "2026-12-05T13:42:17+00:00",
-      "published_day": "2026-12-05",
+      "title": "Elektromotory boli slepá ulička, tadiaľ by sa F1 nemala uberať. Homola, Fabry, Norský a Urbán hodnotia sezónu",
+      "url": "https://dennikn.sk/5766049/elektromotory-boli-slepa-ulicka-tadial-by-sa-f1-nemala-uberat-homola-fabry-norsky-a-urban-hodnotia-sezonu/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5766049-1.mp3",
+      "published": "2026-12-06T16:25:34+00:00",
+      "published_day": "2026-12-06",
       "categories": [
-        "Komentáre"
+        "Šport a pohyb",
+        "Formula 1",
+        "Motorizmus",
+        "Panel expertov"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
     },
     {
-      "title": "Slovensko sa ocitlo v prvej dvadsiatke rebríčka OSN o prírode. Ornitológ by k výsledku pridal číslo, ktoré v ňom chýba",
-      "url": "https://dennikn.sk/5733879/slovensko-sa-ocitlo-v-prvej-dvadsiatke-rebricka-osn-o-prirode-ornitolog-by-k-vysledku-pridal-cislo-ktore-v-nom-chyba/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5733879-1.mp3",
-      "published": "2026-12-05T11:05:38+00:00",
-      "published_day": "2026-12-05",
+      "title": "Fico obvinil ukrajinských politikov z predlžovania vojny. Putina si znovu netrúfol spomenúť",
+      "url": "https://dennikn.sk/5765896/fico-obvinil-ukrajinskych-politikov-z-predlzovania-vojny-putina-si-znovu-netrufol-spomenut/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765896-1.mp3",
+      "published": "2026-12-06T14:47:42+00:00",
+      "published_day": "2026-12-06",
       "categories": [
         "Slovensko",
-        "Svet",
-        "Ochrana prírody"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
-    },
-    {
-      "title": "Za banálny nacionalizmus, „primitívny parlamentarizmus“ ani naivnú revoltu neumriem",
-      "url": "https://dennikn.sk/5729276/za-banalny-nacionalizmus-primitivny-parlamentarizmus-ani-naivnu-revoltu-neumriem/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5729276-1.mp3",
-      "published": "2026-12-05T10:22:14+00:00",
-      "published_day": "2026-12-05",
-      "categories": [
-        "Komentáre"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
-    },
-    {
-      "title": "Kremeľ z fiktívneho rozhovoru lídrov Británie a Francúzska spravil medzinárodnú kauzu. Čo tým sleduje?",
-      "url": "https://dennikn.sk/5764723/kremel-z-fiktivneho-rozhovoru-lidrov-britanie-a-francuzska-spravil-medzinarodnu-kauzu-co-tym-sleduje/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5764723-1.mp3",
-      "published": "2026-12-05T09:39:46+00:00",
-      "published_day": "2026-12-05",
-      "categories": [
-        "Svet",
-        "Hoaxy a propaganda",
-        "Vladimir Putin",
+        "Ficova vláda",
+        "Robert Fico",
         "Vojna na Ukrajine"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
     },
     {
-      "title": "Slováci neprestali investovať ani v neistom roku, no nakupovali draho a predávali lacno",
-      "url": "https://dennikn.sk/5734290/slovaci-neprestali-investovat-ani-v-neistom-roku-no-nakupovali-draho-a-predavali-lacno/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5734290-1.mp3",
-      "published": "2026-12-05T09:03:57+00:00",
-      "published_day": "2026-12-05",
+      "title": "Takí sú tí druhí",
+      "url": "https://dennikn.sk/5765996/taki-su-ti-druhi/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765996-1.mp3",
+      "published": "2026-12-06T12:56:27+00:00",
+      "published_day": "2026-12-06",
       "categories": [
-        "Ekonomika",
-        "Slovensko",
-        "Investovanie a úvery"
+        "Komentáre",
+        "Dnes píše"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
     },
     {
-      "title": "Mikloš, Kobzová, Ondrejcsák, Tóda: V Bruseli sú radi, že Fico odchádza zo samitov skôr",
-      "url": "https://dennikn.sk/5731231/miklos-kobzova-ondrejcsak-toda-v-bruseli-su-radi-ze-fico-odchadza-zo-samitov-skor/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5731231-1.mp3",
-      "published": "2026-12-05T07:00:00+00:00",
-      "published_day": "2026-12-05",
+      "title": "Robert Fico sa stal temnou osobnosťou, lebo sa tak rozhodol",
+      "url": "https://dennikn.sk/5765891/robert-fico-sa-stal-temnou-osobnostou-lebo-sa-tak-rozhodol/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765891-1.mp3",
+      "published": "2026-12-06T12:18:04+00:00",
+      "published_day": "2026-12-06",
       "categories": [
-        "Audio N",
-        "Slovensko",
-        "Donald Trump",
-        "Ficova vláda",
-        "Péter Magyar",
+        "Komentáre",
         "Robert Fico",
-        "Vojna na Ukrajine",
-        "Volodymyr Zelenskyj"
+        "Smer"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
     },
     {
-      "title": "Deťom rozdával cukríky a chudobným peniaze. Česi svojho posledného korunovaného kráľa Ferdinanda I. milovali",
-      "url": "https://dennikn.sk/5733592/detom-rozdaval-cukriky-a-chudobnym-peniaze-cesi-svojho-posledneho-korunovaneho-krala-ferdinanda-i-milovali/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5733592-1.mp3",
-      "published": "2026-12-05T07:00:00+00:00",
-      "published_day": "2026-12-05",
+      "title": "Nedeľná nekázeň: Na obete v Kolačkove nestačí myslieť v modlitbách",
+      "url": "https://dennikn.sk/5765813/nedelna-nekazen-na-obete-v-kolackove-nestaci-mysliet-v-modlitbach/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765813-1.mp3",
+      "published": "2026-12-06T11:03:02+00:00",
+      "published_day": "2026-12-06",
       "categories": [
-        "Svet",
-        "Česko",
-        "História"
+        "Komentáre",
+        "Nedeľná nekázeň"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-05T17:41:11.219393+00:00",
-      "last_seen": "2026-12-05T17:41:11.219393+00:00"
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
+    },
+    {
+      "title": "Rasizmus voči Rómom sa týka nás všetkých. Mňa i vás",
+      "url": "https://dennikn.sk/5765852/rasizmus-voci-romom-sa-tyka-nas-vsetkych-mna-i-vas/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765852-1.mp3",
+      "published": "2026-12-06T10:48:29+00:00",
+      "published_day": "2026-12-06",
+      "categories": [
+        "Komentáre",
+        "Do hĺbky s Jánom Markošom",
+        "Rómovia"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
+    },
+    {
+      "title": "Predčasná voľba kandidáta na generálneho prokurátora: Dvaja kohúti na jednom smetisku?",
+      "url": "https://dennikn.sk/5765815/predcasna-volba-kandidata-na-generalneho-prokuratora-dvaja-kohuti-na-jednom-smetisku/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5765815-1.mp3",
+      "published": "2026-12-06T10:09:36+00:00",
+      "published_day": "2026-12-06",
+      "categories": [
+        "Komentáre",
+        "Ficova vláda",
+        "Maroš Žilinka",
+        "Robert Fico",
+        "Robert Kaliňák"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
+    },
+    {
+      "title": "Ráno s NHL: V Calgary chcú viac Pospíšilov, ale hráč ako Pospíšil je v NHL len jeden",
+      "url": "https://dennikn.sk/5764348/rano-s-nhl-v-calgary-chcu-viac-pospisilov-ale-hrac-ako-pospisil-je-v-nhl-len-jeden/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5764348-1.mp3",
+      "published": "2026-12-06T06:25:26+00:00",
+      "published_day": "2026-12-06",
+      "categories": [
+        "Šport a pohyb",
+        "Hokej",
+        "Martin Pospíšil",
+        "NHL",
+        "Ráno s NHL"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-06T17:36:47.500687+00:00",
+      "last_seen": "2026-12-06T17:36:47.500687+00:00"
     }
   ]
 }
