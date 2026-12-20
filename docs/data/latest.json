@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:00:31.109646+00:00",
+  "generated_at": "2026-12-20T19:45:08.761023+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,8 +22,8 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 9,
-  "total_count": 5522,
+  "count": 14,
+  "total_count": 5527,
   "latest_day": "2026-12-20",
   "categories": [
     "1. svetová vojna",
@@ -816,6 +816,92 @@
   ],
   "articles": [
     {
+      "title": "Cena ropy padá. Aj keď vojnu hneď neukončí, Putinovi naruší pokojný spánok",
+      "url": "https://dennikn.sk/6455801/cena-ropy-pada-aj-ked-vojnu-hned-neukonci-putinovi-narusi-pokojny-spanok/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6455801-1.mp3",
+      "published": "2026-12-20T19:28:18+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Svet",
+        "Ceny energií",
+        "Rusko",
+        "Vladimir Putin"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-20T19:44:20.928075+00:00",
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
+    },
+    {
+      "title": "Týždňový newsfilter: Fico s Hlasom po dôchodcoch bojujú aj o učiteľov",
+      "url": "https://dennikn.sk/6456395/tyzdnovy-newsfilter-fico-s-hlasom-sa-po-dochodcoch-biju-aj-o-ucitelov/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6456395-1.mp3",
+      "published": "2026-12-20T18:08:49+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Komentáre",
+        "Ficova vláda",
+        "Hlas",
+        "Newsfilter",
+        "Robert Fico",
+        "Tomáš Drucker"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-20T19:44:20.928075+00:00",
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
+    },
+    {
+      "title": "V týchto časoch nám veľmi chýba hlas Antona Srholca, hovorí fotograf Martin Petrík, ktorý o ňom pripravil výstavu",
+      "url": "https://dennikn.sk/5920165/v-tychto-casoch-nam-velmi-chyba-hlas-antona-srholca-hovori-fotograf-martin-petrik-ktory-o-nom-pripravil-vystavu/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5920165-1.mp3",
+      "published": "2026-12-20T17:15:09+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Kultúra",
+        "Slovensko",
+        "Československo",
+        "História",
+        "Rozhovory",
+        "Vizuálne umenie"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-20T19:44:20.928075+00:00",
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
+    },
+    {
+      "title": "Spisovateľ Ľubo Dobrovoda: Hulvátov si volíme znova a znova, mali by sme si viac vážiť slušnosť",
+      "url": "https://dennikn.sk/5920510/spisovatel-lubo-dobrovoda-hulvatov-si-volime-znova-a-znova-mali-by-sme-si-viac-vazit-slusnost/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5920510-1.mp3",
+      "published": "2026-12-20T17:12:10+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Kultúra",
+        "Rodina a vzťahy",
+        "Slovensko",
+        "Alkoholizmus",
+        "Knihy",
+        "Rozhovory",
+        "Životy mužov"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-20T19:44:20.928075+00:00",
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
+    },
+    {
+      "title": "Prečo je toľko ľudí chorých? Nový variant covidu sa šíri rýchlejšie, pribúda aj prípadov chrípky",
+      "url": "https://dennikn.sk/6456000/preco-je-tolko-ludi-chorych-novy-variant-covidu-sa-siri-rychlejsie-pribuda-aj-pripadov-chripky/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6456000-1.mp3",
+      "published": "2026-12-20T15:23:48+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Slovensko",
+        "Koronavírus",
+        "Zdravotníctvo"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-20T19:44:20.928075+00:00",
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
+    },
+    {
       "title": "Apokalypsa sa nekoná. NBÚ aj Brusel vysvetlili, čo robia hekeri s AI – a čo máte robiť vy",
       "url": "https://dennikn.sk/6455810/apokalypsa-sa-odklada-co-o-hekeroch-s-ai-vieme-bez-paniky-a-co-radia-odbornici/",
       "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6455810-1.mp3",
@@ -830,7 +916,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "Ruský trest za pomoc Ukrajine? Američania za výbuchmi v srbskej továrni vidia GRU, píšu New York Times",
@@ -844,7 +930,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "Žije vo Francúzsku a na Gemeri obnovila ručnú výrobu sklenených vianočných ozdôb. Je to niečo, čo prvýkrát spojilo región, vraví",
@@ -857,7 +943,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "Studne vyschli, na vodovod čakajú štyridsať rokov. Na Gemeri bude cez sviatky zásobovanie vodou ešte ťažšie",
@@ -871,7 +957,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "Obetovali by ste život jedného človeka za záchranu piatich?",
@@ -885,7 +971,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "„Sú tu nejakí moji ľudia?“ Koncert Rytmusa vám o Slovensku povie viac než prieskumy",
@@ -901,7 +987,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "Empatia z nás automaticky nerobí láskavých ľudí, hovorí Nadja Heym, ktorá skúma temných empatov",
@@ -918,7 +1004,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "Čo pozerať na Vianoce? 24 tipov na filmy a seriály od redakcie Denníka N",
@@ -936,7 +1022,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     },
     {
       "title": "Martin Cibák o výchove športovca: Dieťa nemá cítiť, že musí dať tri góly, aby uspokojilo rodiča",
@@ -953,7 +1039,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-20T15:00:04.938079+00:00",
-      "last_seen": "2026-12-20T15:00:04.938079+00:00"
+      "last_seen": "2026-12-20T19:44:20.928075+00:00"
     }
   ]
 }
