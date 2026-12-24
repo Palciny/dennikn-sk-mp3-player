@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:15:02.961173+00:00",
+  "generated_at": "2026-12-24T16:04:23.699719+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,9 +22,9 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 28,
-  "total_count": 5615,
-  "latest_day": "2026-12-23",
+  "count": 7,
+  "total_count": 5627,
+  "latest_day": "2026-12-24",
   "categories": [
     "1. svetová vojna",
     "17. november",
@@ -558,6 +558,7 @@
     "Životy žien"
   ],
   "published_days": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -822,459 +823,114 @@
   ],
   "articles": [
     {
-      "title": "Najlepšie Shootyho karikatúry roka 2026",
-      "url": "https://dennikn.sk/6462963/najlepsie-shootyho-karikatury-roka-2026/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6462963-1.mp3",
-      "published": "2026-12-23T15:52:10+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Komentáre",
-        "Rok 2026"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Na chvíľu budeme žiť ako dve rôzne mestá. Situácia v Zaporižží je kritická, Rusi sa ju chystajú rozpoliť",
-      "url": "https://dennikn.sk/6461903/na-chvilu-budeme-zit-ako-dve-rozne-mesta-situacia-v-zaporizzi-je-kriticka-rusi-sa-ju-chystaju-rozpolit/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6461903-1.mp3",
-      "published": "2026-12-23T15:45:50+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Svet",
-        "Vojna na Ukrajine",
-        "Volodymyr Zelenskyj"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Vyhovuje rozširovanie vojny viac Rusku než Ukrajine?",
-      "url": "https://dennikn.sk/6460627/vyhovuje-rozsirovanie-vojny-viac-rusku-nez-ukrajine/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460627-1.mp3",
-      "published": "2026-12-23T15:31:56+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Komentáre",
-        "Vojna na Ukrajine"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Výpisy z kreditných kariet môžu Ficovi prehrať voľby",
-      "url": "https://dennikn.sk/6463015/vypisy-z-kreditnych-kariet-mozu-ficovi-prehrat-volby/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6463015-1.mp3",
-      "published": "2026-12-23T15:30:06+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Komentáre",
-        "Ficova vláda",
-        "Robert Fico",
-        "Tomáš Taraba"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Mal cestovať na samit, výpis z karty ukázal, že Kamenický navštívil galériu vzdialenú dvetisíc kilometrov od rokovania. Predstavil sa ako umelec",
-      "url": "https://dennikn.sk/6462069/mal-cestovat-len-na-samit-vypis-z-karty-ukazal-ze-kamenicky-navstivil-galeriu-vzdialenu-2-tisic-kilometrov-od-rokovania-predstavil-sa-ako-umelec/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6462069-1.mp3",
-      "published": "2026-12-23T15:12:39+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Slovensko",
-        "Ficova vláda",
-        "India",
-        "Ladislav Kamenický"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Najväčší mýtus o požiaroch je, že nás zobudí dym alebo zápach, hovorí odborník na požiarnu prevenciu",
-      "url": "https://dennikn.sk/6460589/najvacsi-mytus-o-poziaroch-je-ze-nas-zobudi-dym-alebo-zapach-hovori-odbornik-na-poziarnu-prevenciu/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460589-1.mp3",
-      "published": "2026-12-23T14:58:45+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Slovensko",
-        "Rozhovory"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "High 5ive: O radosti posielať darčeky cudzím ľuďom",
-      "url": "https://dennikn.sk/6460718/high-5ive-o-radosti-posielat-darceky-cudzim-ludom/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460718-1.mp3",
-      "published": "2026-12-23T14:45:59+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Kultúra",
-        "High 5ive"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Vývoj bojov (1762. deň): Rusi šetrili sily a pred vianočným prímerím drvivo zaútočili, Ukrajina asi dostane Eurofightery",
-      "url": "https://dennikn.sk/6461926/vyvoj-bojov-1762-den-rusi-setrili-sily-a-pred-vianocnym-primerim-drvivo-zautocili-ukrajina-asi-dostane-eurofightery/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/export-VB-23122026.mp3",
-      "published": "2026-12-23T14:01:21+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Komentáre",
-        "Svet",
-        "Vojna na Ukrajine",
-        "Vývoj bojov na Ukrajine"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Danglár: Koniec prestrelky",
-      "url": "https://dennikn.sk/6462771/danglar-koniec-prestrelky/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/vredakcii23122026.mp3",
-      "published": "2026-12-23T13:38:25+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Komentáre",
-        "Kultúra",
-        "Danglár",
-        "Filmy"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Petržalka pozastavila svoje bezplatné parkovanie. Hrčka varuje pred parkovacím eldorádom, hrozí dvom tretinám sídliska",
-      "url": "https://dennikn.sk/6462136/petrzalka-pozastavila-svoje-bezplatne-parkovanie-hrcka-varuje-pred-parkovacim-eldoradom-hrozi-dvom-tretinam-sidliska/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6462136-1.mp3",
-      "published": "2026-12-23T13:10:45+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Slovensko",
-        "Bratislava"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Hekeri za pár dní pripravili ľudí o peniaze v banke, osobné údaje aj možnosť natankovať",
-      "url": "https://dennikn.sk/6460335/kyberutoky-za-par-dni-otriasli-doverou-v-digitalny-svet/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460335-1.mp3",
-      "published": "2026-12-23T12:34:26+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Ekonomika",
-        "Slovensko",
-        "AI",
-        "Firmy",
-        "Hekeri a kyberbezpečnosť",
-        "Newsfilter o AI",
-        "Technológie"
-      ],
-      "feed_url": "https://dennikn.sk/slovensko/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Všetky stromy lesa. Ako spolu hovoriť pri vianočnom stole?",
-      "url": "https://dennikn.sk/6460432/vsetky-stromy-lesa-ako-spolu-hovorit-pri-vianocnom-stole/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460432-1.mp3",
-      "published": "2026-12-23T11:25:12+00:00",
-      "published_day": "2026-12-23",
+      "title": "Vianoce za ostnatým drôtom: sviatky, ktoré väzni v gulagoch slávili potajomky",
+      "url": "https://dennikn.sk/6460808/vianoce-za-ostnatym-drotom-sviatky-ktore-vazni-v-gulagoch-slavili-potajomky/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460808-1.mp3",
+      "published": "2026-12-24T11:55:03+00:00",
+      "published_day": "2026-12-24",
       "categories": [
         "Komentáre"
       ],
-      "feed_url": "https://dennikn.sk/komentare/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-24T16:03:51.083897+00:00",
+      "last_seen": "2026-12-24T16:03:51.083897+00:00"
     },
     {
-      "title": "Lepšia kreatíva zarobí viac aj pri rovnakom rozpočte",
-      "url": "https://dennikn.sk/5916433/lepsia-kreativa-zarobi-viac-aj-pri-rovnakom-rozpocte/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5916433-1.mp3",
-      "published": "2026-12-23T11:23:28+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Ekonomika",
-        "AI",
-        "Firmy",
-        "Marš",
-        "Médiá",
-        "Obchod"
-      ],
-      "feed_url": "https://dennikn.sk/ekonomika/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Biele Vianoce boli vždy trochu mýtus, väčšina Slovenska ich opäť nezažije",
-      "url": "https://dennikn.sk/6459854/biele-vianoce-boli-vzdy-trochu-mytus-vacsina-slovenska-ich-opat-nezazije/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6459854-1.mp3",
-      "published": "2026-12-23T11:02:22+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Audio N",
-        "Ekonomika",
-        "Slovensko",
-        "Klimatická kríza",
-        "Ochrana prírody",
-        "Počasie",
-        "Predpoveď počasia",
-        "Zelený newsfilter"
-      ],
-      "feed_url": "https://dennikn.sk/slovensko/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Zbombardovaná transatlantická dôvera",
-      "url": "https://dennikn.sk/6462225/zbombardovana-transatlanticka-dovera/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6462225-1.mp3",
-      "published": "2026-12-23T10:20:56+00:00",
-      "published_day": "2026-12-23",
+      "title": "Prečo so sebou nosím mincu z čias Františka Jozefa",
+      "url": "https://dennikn.sk/6460470/preco-so-sebou-nosim-mincu-z-cias-frantiska-jozefa/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460470-1.mp3",
+      "published": "2026-12-24T11:54:20+00:00",
+      "published_day": "2026-12-24",
       "categories": [
         "Komentáre",
-        "USA",
-        "Vojna na Ukrajine"
+        "Do hĺbky s Jánom Markošom"
       ],
-      "feed_url": "https://dennikn.sk/komentare/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-24T16:03:51.083897+00:00",
+      "last_seen": "2026-12-24T16:03:51.083897+00:00"
     },
     {
-      "title": "Čo ostane z Vianoc?",
-      "url": "https://dennikn.sk/6462191/co-ostane-z-vianoc/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6462191-1.mp3",
-      "published": "2026-12-23T10:08:20+00:00",
-      "published_day": "2026-12-23",
+      "title": "Ako prežiť Vianoce a nezblázniť sa",
+      "url": "https://dennikn.sk/6460769/ako-prezit-vianoce-a-nezblaznit-sa/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460769-1.mp3",
+      "published": "2026-12-24T11:13:36+00:00",
+      "published_day": "2026-12-24",
       "categories": [
         "Komentáre",
         "Dnes píše"
       ],
-      "feed_url": "https://dennikn.sk/komentare/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-24T16:03:51.083897+00:00",
+      "last_seen": "2026-12-24T16:03:51.083897+00:00"
     },
     {
-      "title": "Najväčšie vianočné nákupy robí Kaliňák: tento rok sú to turecké zbrane za 70 miliónov",
-      "url": "https://dennikn.sk/6460082/najvacsie-vianocne-nakupy-robi-kalinak-tento-rok-su-to-turecke-zbrane-za-70-milionov/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460082-1.mp3",
-      "published": "2026-12-23T09:53:29+00:00",
-      "published_day": "2026-12-23",
+      "title": "Demokracia a právnické profesie: kde je Slovensko?",
+      "url": "https://dennikn.sk/6457706/demokracia-a-pravnicke-profesie-kde-je-slovensko/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6457706-1.mp3",
+      "published": "2026-12-24T09:41:00+00:00",
+      "published_day": "2026-12-24",
       "categories": [
-        "Slovensko",
-        "Robert Kaliňák",
-        "Slovenská armáda",
-        "Vojenské nákupy"
+        "Komentáre"
       ],
-      "feed_url": "https://dennikn.sk/slovensko/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-24T16:03:51.083897+00:00",
+      "last_seen": "2026-12-24T16:03:51.083897+00:00"
     },
     {
-      "title": "Odhaľuje bratislavské dvory a skryté zákutia: Dobrý vnútroblok spoznáte aj podľa lavičiek s operadlom",
-      "url": "https://dennikn.sk/5921272/odhaluje-bratislavske-dvory-a-skryte-zakutia-dobry-vnutroblok-spoznate-aj-podla-laviciek-s-operadlom/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5921272-1.mp3",
-      "published": "2026-12-23T09:03:32+00:00",
-      "published_day": "2026-12-23",
+      "title": "Naše deti rastú, no na väčší byt teraz nemáme. Ako im vytvoriť dosť priestoru na hru a spánok?",
+      "url": "https://dennikn.sk/6461867/nase-deti-rastu-no-na-vacsi-byt-teraz-nemame-ako-im-vytvorit-dost-priestoru-na-hru-a-spanok/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6461867-1.mp3",
+      "published": "2026-12-24T07:00:00+00:00",
+      "published_day": "2026-12-24",
       "categories": [
         "Bývanie a záhrada",
-        "Slovensko",
+        "Rodina a vzťahy",
         "Architektúra a dizajn",
-        "Bratislava",
-        "Pekné veci",
+        "Heroine",
+        "Poradňa o bývaní a záhrade",
         "Reality",
-        "Rodičovstvo",
-        "Rozhovory",
-        "Záhrada"
+        "Rodičovstvo"
       ],
-      "feed_url": "https://dennikn.sk/slovensko/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-24T16:03:51.083897+00:00",
+      "last_seen": "2026-12-24T16:03:51.083897+00:00"
     },
     {
-      "title": "Deň pred Vianocami mi oznámili, že sa mám s deťmi vysťahovať do drevenice. Príbehy troch rodín, ktorým Vianoce zničili komunisti",
-      "url": "https://dennikn.sk/6459319/den-pred-vianocami-mi-oznamili-ze-sa-mam-s-detmi-vystahovat-do-drevenice-pribehy-troch-rodin-ktorym-vianoce-znicili-komunisti/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6459319-1.mp3",
-      "published": "2026-12-23T08:54:37+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Rodina a vzťahy",
-        "Slovensko",
-        "2. svetová vojna",
-        "Československo",
-        "História",
-        "Rodičovstvo",
-        "Životy mužov",
-        "Životy žien"
-      ],
-      "feed_url": "https://dennikn.sk/slovensko/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Ak pred Vianocami zaspávate s úzkosťami, skúste sa zamyslieť, či nechcete niektoré tradície vynechať",
-      "url": "https://dennikn.sk/6459384/ak-pred-vianocami-zaspavate-s-uzkostami-skuste-sa-zamysliet-ci-nechcete-niektore-tradicie-vynechat/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6459384-1.mp3",
-      "published": "2026-12-23T08:50:24+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Rodina a vzťahy",
-        "Deti a Vianoce",
-        "Duševné zdravie",
-        "Rozhovory",
-        "Vzťahy"
-      ],
-      "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Trumpov svet (705. deň): Prijal rekordne málo zákonov, dopustil tri shutdowny. Republikánmi vedený kongres končí",
-      "url": "https://dennikn.sk/6460750/trumpov-svet-705-den-prijal-rekordne-malo-zakonov-dopustil-tri-shutdowny-republikanmi-vedeny-kongres-konci/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460750-1.mp3",
-      "published": "2026-12-23T08:31:25+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Svet",
-        "Donald Trump",
-        "Trumpov svet (vývoj v Bielom dome)",
-        "USA"
-      ],
-      "feed_url": "https://dennikn.sk/svet/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Graf roka Daniela Kráľa: Prečo iránska vojna nespôsobila taký inflačný šok ako ruská invázia na Ukrajinu",
-      "url": "https://dennikn.sk/5896077/graf-roka-daniela-krala-preco-iranska-vojna-nesposobila-taky-inflacny-sok-ako-ruska-invazia-na-ukrajinu/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5896077-1.mp3",
-      "published": "2026-12-23T08:23:06+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Ekonomika",
-        "Slovensko",
-        "Graf dňa",
-        "Inflácia",
-        "Irán",
-        "Vojna na Ukrajine"
-      ],
-      "feed_url": "https://dennikn.sk/slovensko/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Montujeme milión áut ročne. Nie je to málo?",
-      "url": "https://dennikn.sk/6460299/montujeme-milion-aut-rocne-nie-je-to-malo/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460299-1.mp3",
-      "published": "2026-12-23T08:17:04+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Ekonomika",
-        "Slovensko",
-        "Automobilový priemysel",
-        "Knihy"
-      ],
-      "feed_url": "https://dennikn.sk/ekonomika/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Ráno s NHL: Slafkovský má po sérii. Zlepší sa, keď si uvedomí, odkiaľ padajú góly, vraví novinár Wilde",
-      "url": "https://dennikn.sk/6461684/rano-s-nhl-slafkovsky-ma-po-serii-zlepsi-sa-ked-si-uvedomi-odkial-padaju-goly-vravi-novinar-wilde/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6461684-1.mp3",
-      "published": "2026-12-23T07:00:56+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Šport a pohyb",
-        "Hokej",
-        "Juraj Slafkovský",
-        "NHL",
-        "Ráno s NHL"
-      ],
-      "feed_url": "https://dennikn.sk/sport/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Vianoce ma stresujú. Ako sa zbaviť pocitu, že musím všetkým pripraviť dokonalé sviatky?",
-      "url": "https://dennikn.sk/6456528/vianoce-ma-stresuju-ako-sa-zbavit-pocitu-ze-musim-vsetkym-pripravit-dokonale-sviatky/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6456528-1.mp3",
-      "published": "2026-12-23T06:20:00+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Rodina a vzťahy",
-        "Duševné zdravie",
-        "Psychologická poradňa",
-        "Životy žien"
-      ],
-      "feed_url": "https://dennikn.sk/rodina-a-vztahy/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Herec Peter Oszlík: Po slovensky som sa poriadne naučil až v pätnástich, na hodinách herectva som sa dlho bál prehovoriť",
-      "url": "https://dennikn.sk/5919968/herec-peter-oszlik-po-slovensky-som-sa-poriadne-naucil-az-v-patnastich-na-hodinach-herectva-som-sa-dlho-bal-prehovorit/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5919968-1.mp3",
-      "published": "2026-12-23T06:00:00+00:00",
-      "published_day": "2026-12-23",
+      "title": "Alžbetka z Perinbaby sa síce objavila na obrazovke po tridsiatich rokoch, no inak spokojne medituje nad excelmi",
+      "url": "https://dennikn.sk/5910806/aj-pre-osial-z-perinbaby-som-sa-na-tridsat-rokov-rozlucila-s-herectvom-vravi-alzbetka-z-kultovej-rozpravky/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5910806-1.mp3",
+      "published": "2026-12-24T07:00:00+00:00",
+      "published_day": "2026-12-24",
       "categories": [
         "Kultúra",
-        "Divadlo a tanec",
-        "Ficova vláda",
+        "Rodina a vzťahy",
+        "Slovensko",
         "Filmy",
+        "Médiá",
+        "Mladí",
+        "Rozhovory",
+        "STVR",
+        "Životy žien"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-24T16:03:51.083897+00:00",
+      "last_seen": "2026-12-24T16:03:51.083897+00:00"
+    },
+    {
+      "title": "Pre Vietnamcov je česká kuchyňa exotická, kapra si urobíme na pive s kôprom a ananásom, vraví foodbloger",
+      "url": "https://dennikn.sk/6459403/pre-vietnamcov-je-ceska-kuchyna-exoticka-kapra-si-urobime-na-pive-s-koprom-a-ananasom-vravi-foodbloger/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6459403-1.mp3",
+      "published": "2026-12-24T06:50:00+00:00",
+      "published_day": "2026-12-24",
+      "categories": [
+        "Svet",
+        "Česko",
+        "Gastro a jedlo",
         "Rozhovory"
       ],
-      "feed_url": "https://dennikn.sk/kultura/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Vlhová potrebovala nabrať, nemala svalovú rezervu. V nočnom slalome získala dôkaz, že jej pauza prospela",
-      "url": "https://dennikn.sk/6461090/vlhova-potrebovala-nabrat-nemala-svalovu-rezervu-v-nocnom-slalome-ziskala-dokaz-ze-jej-pauza-prospela/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6461090-1.mp3",
-      "published": "2026-12-23T05:48:36+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Šport a pohyb",
-        "Lyžovanie",
-        "Petra Vlhová"
-      ],
-      "feed_url": "https://dennikn.sk/sport/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
-    },
-    {
-      "title": "Ekonomický newsfilter: Vlna útokov graduje. Hekeri zasiahli banku aj hudobniny",
-      "url": "https://dennikn.sk/6461365/ekonomicky-newsfilter-vlna-utokov-graduje-hekeri-zasiahli-banku-aj-hudobniny/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6461365-1.mp3",
-      "published": "2026-12-23T05:29:44+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Audio N",
-        "Ekonomika",
-        "Slovensko",
-        "Svet",
-        "Ekonomický newsfilter",
-        "Hekeri a kyberbezpečnosť"
-      ],
-      "feed_url": "https://dennikn.sk/svet/feed/",
-      "first_seen": "2026-12-23T16:14:02.207720+00:00",
-      "last_seen": "2026-12-23T16:14:02.207720+00:00"
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-24T16:03:51.083897+00:00",
+      "last_seen": "2026-12-24T16:03:51.083897+00:00"
     }
   ]
 }
