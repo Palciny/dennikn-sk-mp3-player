@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:04:23.699719+00:00",
+  "generated_at": "2026-12-25T16:11:44.242251+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,9 +22,9 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 7,
-  "total_count": 5627,
-  "latest_day": "2026-12-24",
+  "count": 3,
+  "total_count": 5630,
+  "latest_day": "2026-12-25",
   "categories": [
     "1. svetová vojna",
     "17. november",
@@ -558,6 +558,7 @@
     "Životy žien"
   ],
   "published_days": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -823,114 +824,58 @@
   ],
   "articles": [
     {
-      "title": "Vianoce za ostnatým drôtom: sviatky, ktoré väzni v gulagoch slávili potajomky",
-      "url": "https://dennikn.sk/6460808/vianoce-za-ostnatym-drotom-sviatky-ktore-vazni-v-gulagoch-slavili-potajomky/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460808-1.mp3",
-      "published": "2026-12-24T11:55:03+00:00",
-      "published_day": "2026-12-24",
+      "title": "Babky Fitnessky z Martina cvičia na dôchodku s ťažkými váhami: Radšej dám 45 eur za fitko ako za lieky",
+      "url": "https://dennikn.sk/5897269/babky-fitnessky-z-martina-cvicia-na-dochodku-s-tazkymi-vahami-radsej-dam-45-eur-za-fitko-ako-za-lieky/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5897269-1.mp3",
+      "published": "2026-12-25T06:37:42+00:00",
+      "published_day": "2026-12-25",
       "categories": [
-        "Komentáre"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-24T16:03:51.083897+00:00",
-      "last_seen": "2026-12-24T16:03:51.083897+00:00"
-    },
-    {
-      "title": "Prečo so sebou nosím mincu z čias Františka Jozefa",
-      "url": "https://dennikn.sk/6460470/preco-so-sebou-nosim-mincu-z-cias-frantiska-jozefa/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460470-1.mp3",
-      "published": "2026-12-24T11:54:20+00:00",
-      "published_day": "2026-12-24",
-      "categories": [
-        "Komentáre",
-        "Do hĺbky s Jánom Markošom"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-24T16:03:51.083897+00:00",
-      "last_seen": "2026-12-24T16:03:51.083897+00:00"
-    },
-    {
-      "title": "Ako prežiť Vianoce a nezblázniť sa",
-      "url": "https://dennikn.sk/6460769/ako-prezit-vianoce-a-nezblaznit-sa/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460769-1.mp3",
-      "published": "2026-12-24T11:13:36+00:00",
-      "published_day": "2026-12-24",
-      "categories": [
-        "Komentáre",
-        "Dnes píše"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-24T16:03:51.083897+00:00",
-      "last_seen": "2026-12-24T16:03:51.083897+00:00"
-    },
-    {
-      "title": "Demokracia a právnické profesie: kde je Slovensko?",
-      "url": "https://dennikn.sk/6457706/demokracia-a-pravnicke-profesie-kde-je-slovensko/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6457706-1.mp3",
-      "published": "2026-12-24T09:41:00+00:00",
-      "published_day": "2026-12-24",
-      "categories": [
-        "Komentáre"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-24T16:03:51.083897+00:00",
-      "last_seen": "2026-12-24T16:03:51.083897+00:00"
-    },
-    {
-      "title": "Naše deti rastú, no na väčší byt teraz nemáme. Ako im vytvoriť dosť priestoru na hru a spánok?",
-      "url": "https://dennikn.sk/6461867/nase-deti-rastu-no-na-vacsi-byt-teraz-nemame-ako-im-vytvorit-dost-priestoru-na-hru-a-spanok/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6461867-1.mp3",
-      "published": "2026-12-24T07:00:00+00:00",
-      "published_day": "2026-12-24",
-      "categories": [
-        "Bývanie a záhrada",
         "Rodina a vzťahy",
-        "Architektúra a dizajn",
-        "Heroine",
-        "Poradňa o bývaní a záhrade",
-        "Reality",
-        "Rodičovstvo"
+        "Šport a pohyb",
+        "Zdravie",
+        "Cesta k zdraviu",
+        "Chudnutie"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-24T16:03:51.083897+00:00",
-      "last_seen": "2026-12-24T16:03:51.083897+00:00"
+      "first_seen": "2026-12-25T16:11:25.058675+00:00",
+      "last_seen": "2026-12-25T16:11:25.058675+00:00"
     },
     {
-      "title": "Alžbetka z Perinbaby sa síce objavila na obrazovke po tridsiatich rokoch, no inak spokojne medituje nad excelmi",
-      "url": "https://dennikn.sk/5910806/aj-pre-osial-z-perinbaby-som-sa-na-tridsat-rokov-rozlucila-s-herectvom-vravi-alzbetka-z-kultovej-rozpravky/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5910806-1.mp3",
-      "published": "2026-12-24T07:00:00+00:00",
-      "published_day": "2026-12-24",
+      "title": "Partner žiarli, obviňuje ma z nevery a robí to už aj pred deťmi. Ako z toho von?",
+      "url": "https://dennikn.sk/6458848/partner-ziarli-obvinuje-ma-z-nevery-a-robi-to-uz-aj-pred-detmi-ako-z-toho-von/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6458848-1.mp3",
+      "published": "2026-12-25T06:20:00+00:00",
+      "published_day": "2026-12-25",
       "categories": [
-        "Kultúra",
         "Rodina a vzťahy",
-        "Slovensko",
-        "Filmy",
-        "Médiá",
-        "Mladí",
-        "Rozhovory",
-        "STVR",
+        "Duševné zdravie",
+        "Psychologická poradňa",
+        "Vzťahy",
         "Životy žien"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-24T16:03:51.083897+00:00",
-      "last_seen": "2026-12-24T16:03:51.083897+00:00"
+      "first_seen": "2026-12-25T16:11:25.058675+00:00",
+      "last_seen": "2026-12-25T16:11:25.058675+00:00"
     },
     {
-      "title": "Pre Vietnamcov je česká kuchyňa exotická, kapra si urobíme na pive s kôprom a ananásom, vraví foodbloger",
-      "url": "https://dennikn.sk/6459403/pre-vietnamcov-je-ceska-kuchyna-exoticka-kapra-si-urobime-na-pive-s-koprom-a-ananasom-vravi-foodbloger/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6459403-1.mp3",
-      "published": "2026-12-24T06:50:00+00:00",
-      "published_day": "2026-12-24",
+      "title": "Cukrárka Pacal: Pochopila som, že pozícia podnikateľky je až za inými rolami, ktoré chcem v živote mať",
+      "url": "https://dennikn.sk/6457802/cukrarka-pacal-pochopila-som-ze-pozicia-podnikatelky-je-az-za-inymi-rolami-ktore-chcem-v-zivote-mat/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6457802-1.mp3",
+      "published": "2026-12-25T06:00:00+00:00",
+      "published_day": "2026-12-25",
       "categories": [
-        "Svet",
-        "Česko",
+        "Ekonomika",
+        "Rodina a vzťahy",
+        "Slovensko",
+        "Firmy",
         "Gastro a jedlo",
-        "Rozhovory"
+        "Pekné veci",
+        "Rozhovory",
+        "Životy žien"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-24T16:03:51.083897+00:00",
-      "last_seen": "2026-12-24T16:03:51.083897+00:00"
+      "first_seen": "2026-12-25T16:11:25.058675+00:00",
+      "last_seen": "2026-12-25T16:11:25.058675+00:00"
     }
   ]
 }
