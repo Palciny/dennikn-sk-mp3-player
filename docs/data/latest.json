@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:11:44.242251+00:00",
+  "generated_at": "2026-12-26T15:29:39.831384+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,9 +22,9 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 3,
-  "total_count": 5630,
-  "latest_day": "2026-12-25",
+  "count": 4,
+  "total_count": 5635,
+  "latest_day": "2026-12-26",
   "categories": [
     "1. svetová vojna",
     "17. november",
@@ -558,6 +558,7 @@
     "Životy žien"
   ],
   "published_days": [
+    "2026-12-26",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -824,58 +825,70 @@
   ],
   "articles": [
     {
-      "title": "Babky Fitnessky z Martina cvičia na dôchodku s ťažkými váhami: Radšej dám 45 eur za fitko ako za lieky",
-      "url": "https://dennikn.sk/5897269/babky-fitnessky-z-martina-cvicia-na-dochodku-s-tazkymi-vahami-radsej-dam-45-eur-za-fitko-ako-za-lieky/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5897269-1.mp3",
-      "published": "2026-12-25T06:37:42+00:00",
-      "published_day": "2026-12-25",
+      "title": "Vianoce v čase ruskej agresie",
+      "url": "https://dennikn.sk/6457895/vianoce-v-case-ruskej-agresie/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6457895-1.mp3",
+      "published": "2026-12-26T14:46:45+00:00",
+      "published_day": "2026-12-26",
       "categories": [
-        "Rodina a vzťahy",
+        "Komentáre",
+        "Vojna na Ukrajine"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-26T15:29:06.590217+00:00",
+      "last_seen": "2026-12-26T15:29:06.590217+00:00"
+    },
+    {
+      "title": "Ak je toto prímerie, ako vyzerá vojna? Štedrý deň s brigádou Azov v zóne smrti",
+      "url": "https://dennikn.sk/6464708/ak-je-toto-primerie-ako-vyzera-vojna-stedry-den-s-brigadou-azov-v-zone-smrti/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6464708-1.mp3",
+      "published": "2026-12-26T10:49:56+00:00",
+      "published_day": "2026-12-26",
+      "categories": [
+        "Svet",
+        "Vojna na Ukrajine"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-26T15:29:06.590217+00:00",
+      "last_seen": "2026-12-26T15:29:06.590217+00:00"
+    },
+    {
+      "title": "Ultrabežkyňa o zime v Tatrách: Keď je najhoršie, vytiahnem kyslé pásiky, hodí sa aj lezecká páska",
+      "url": "https://dennikn.sk/5909360/ultrabezkyna-o-zime-v-tatrach-ked-je-najhorsie-vytiahnem-kysle-pasiky-hodi-sa-aj-lezecka-paska/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5909360-1.mp3",
+      "published": "2026-12-26T06:37:57+00:00",
+      "published_day": "2026-12-26",
+      "categories": [
         "Šport a pohyb",
-        "Zdravie",
-        "Cesta k zdraviu",
-        "Chudnutie"
+        "Trailový beh",
+        "Turistika a outdoor"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-25T16:11:25.058675+00:00",
-      "last_seen": "2026-12-25T16:11:25.058675+00:00"
+      "first_seen": "2026-12-26T15:29:06.590217+00:00",
+      "last_seen": "2026-12-26T15:29:06.590217+00:00"
     },
     {
-      "title": "Partner žiarli, obviňuje ma z nevery a robí to už aj pred deťmi. Ako z toho von?",
-      "url": "https://dennikn.sk/6458848/partner-ziarli-obvinuje-ma-z-nevery-a-robi-to-uz-aj-pred-detmi-ako-z-toho-von/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6458848-1.mp3",
-      "published": "2026-12-25T06:20:00+00:00",
-      "published_day": "2026-12-25",
+      "title": "Režisér Jaro Vojtek: To, že dnes nepijem, považujem za zázrak",
+      "url": "https://dennikn.sk/5911236/reziser-jaro-vojtek-to-ze-dnes-nepijem-povazujem-za-zazrak/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5911236-1.mp3",
+      "published": "2026-12-26T05:30:00+00:00",
+      "published_day": "2026-12-26",
       "categories": [
-        "Rodina a vzťahy",
-        "Duševné zdravie",
-        "Psychologická poradňa",
-        "Vzťahy",
-        "Životy žien"
-      ],
-      "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-25T16:11:25.058675+00:00",
-      "last_seen": "2026-12-25T16:11:25.058675+00:00"
-    },
-    {
-      "title": "Cukrárka Pacal: Pochopila som, že pozícia podnikateľky je až za inými rolami, ktoré chcem v živote mať",
-      "url": "https://dennikn.sk/6457802/cukrarka-pacal-pochopila-som-ze-pozicia-podnikatelky-je-az-za-inymi-rolami-ktore-chcem-v-zivote-mat/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6457802-1.mp3",
-      "published": "2026-12-25T06:00:00+00:00",
-      "published_day": "2026-12-25",
-      "categories": [
-        "Ekonomika",
+        "Kultúra",
         "Rodina a vzťahy",
         "Slovensko",
-        "Firmy",
-        "Gastro a jedlo",
-        "Pekné veci",
+        "Alkoholizmus",
+        "Duševné zdravie",
+        "Ficova vláda",
+        "Filmy",
+        "Mladí",
         "Rozhovory",
-        "Životy žien"
+        "Zdravotníctvo",
+        "Životy mužov"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-25T16:11:25.058675+00:00",
-      "last_seen": "2026-12-25T16:11:25.058675+00:00"
+      "first_seen": "2026-12-26T15:29:06.590217+00:00",
+      "last_seen": "2026-12-26T15:29:06.590217+00:00"
     }
   ]
 }
