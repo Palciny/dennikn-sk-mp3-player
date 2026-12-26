@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:29:39.831384+00:00",
+  "generated_at": "2026-12-26T19:53:34.045885+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,8 +22,8 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 4,
-  "total_count": 5635,
+  "count": 5,
+  "total_count": 5636,
   "latest_day": "2026-12-26",
   "categories": [
     "1. svetová vojna",
@@ -825,6 +825,22 @@
   ],
   "articles": [
     {
+      "title": "Ako keby nám zbombardovali Devín",
+      "url": "https://dennikn.sk/6464963/ako-keby-nam-zbombardovali-devin/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6464963-1.mp3",
+      "published": "2026-12-26T17:18:04+00:00",
+      "published_day": "2026-12-26",
+      "categories": [
+        "Komentáre",
+        "Rusko",
+        "Vladimir Putin",
+        "Vojna na Ukrajine"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-26T19:53:05.852322+00:00",
+      "last_seen": "2026-12-26T19:53:05.852322+00:00"
+    },
+    {
       "title": "Vianoce v čase ruskej agresie",
       "url": "https://dennikn.sk/6457895/vianoce-v-case-ruskej-agresie/",
       "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6457895-1.mp3",
@@ -836,7 +852,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T15:29:06.590217+00:00"
+      "last_seen": "2026-12-26T19:53:05.852322+00:00"
     },
     {
       "title": "Ak je toto prímerie, ako vyzerá vojna? Štedrý deň s brigádou Azov v zóne smrti",
@@ -850,7 +866,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T15:29:06.590217+00:00"
+      "last_seen": "2026-12-26T19:53:05.852322+00:00"
     },
     {
       "title": "Ultrabežkyňa o zime v Tatrách: Keď je najhoršie, vytiahnem kyslé pásiky, hodí sa aj lezecká páska",
@@ -865,7 +881,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T15:29:06.590217+00:00"
+      "last_seen": "2026-12-26T19:53:05.852322+00:00"
     },
     {
       "title": "Režisér Jaro Vojtek: To, že dnes nepijem, považujem za zázrak",
@@ -888,7 +904,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T15:29:06.590217+00:00"
+      "last_seen": "2026-12-26T19:53:05.852322+00:00"
     }
   ]
 }
