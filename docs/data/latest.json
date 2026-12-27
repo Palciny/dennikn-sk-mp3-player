@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:53:34.045885+00:00",
+  "generated_at": "2026-12-27T15:50:56.362420+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,9 +22,9 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 5,
-  "total_count": 5636,
-  "latest_day": "2026-12-26",
+  "count": 7,
+  "total_count": 5643,
+  "latest_day": "2026-12-27",
   "categories": [
     "1. svetová vojna",
     "17. november",
@@ -558,6 +558,7 @@
     "Životy žien"
   ],
   "published_days": [
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -825,86 +826,110 @@
   ],
   "articles": [
     {
-      "title": "Ako keby nám zbombardovali Devín",
-      "url": "https://dennikn.sk/6464963/ako-keby-nam-zbombardovali-devin/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6464963-1.mp3",
-      "published": "2026-12-26T17:18:04+00:00",
-      "published_day": "2026-12-26",
+      "title": "Čo v roku 2026 najviac počúvali Jana Kirschner, Martin Valihora, Vec, Katarína Máliková, David Kollar a ďalší hudobníci",
+      "url": "https://dennikn.sk/6460036/co-v-roku-2026-najviac-pocuvali-jana-kirschner-martin-valihora-vec-katarina-malikova-david-kollar-a-dalsi-hudobnici/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460036-1.mp3",
+      "published": "2026-12-27T14:40:03+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Kultúra",
+        "Hudba",
+        "Rok 2026"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-27T15:49:50.317683+00:00",
+      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+    },
+    {
+      "title": "Malá výprava za hranice jazyka",
+      "url": "https://dennikn.sk/6465633/mala-vyprava-za-hranice-jazyka/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6465633-1.mp3",
+      "published": "2026-12-27T13:10:12+00:00",
+      "published_day": "2026-12-27",
       "categories": [
         "Komentáre",
-        "Rusko",
+        "Filozofické otázky"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-27T15:49:50.317683+00:00",
+      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+    },
+    {
+      "title": "Fico znovu zamieril do Ruska. Vyzeráme ako zradcovia, hovorí Duleba",
+      "url": "https://dennikn.sk/6465488/fico-znovu-planuje-letiet-do-ruska-vyzerame-ako-zradcovia-hovori-duleba/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6465488-2.mp3",
+      "published": "2026-12-27T11:29:30+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Slovensko",
+        "Svet",
+        "Robert Fico",
         "Vladimir Putin",
         "Vojna na Ukrajine"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-26T19:53:05.852322+00:00",
-      "last_seen": "2026-12-26T19:53:05.852322+00:00"
+      "first_seen": "2026-12-27T15:49:50.317683+00:00",
+      "last_seen": "2026-12-27T15:49:50.317683+00:00"
     },
     {
-      "title": "Vianoce v čase ruskej agresie",
-      "url": "https://dennikn.sk/6457895/vianoce-v-case-ruskej-agresie/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6457895-1.mp3",
-      "published": "2026-12-26T14:46:45+00:00",
-      "published_day": "2026-12-26",
+      "title": "Morálny kompas",
+      "url": "https://dennikn.sk/6465426/moralny-kompas/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6465426-1.mp3",
+      "published": "2026-12-27T08:35:41+00:00",
+      "published_day": "2026-12-27",
       "categories": [
         "Komentáre",
+        "Dnes píše",
         "Vojna na Ukrajine"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T19:53:05.852322+00:00"
+      "first_seen": "2026-12-27T15:49:50.317683+00:00",
+      "last_seen": "2026-12-27T15:49:50.317683+00:00"
     },
     {
-      "title": "Ak je toto prímerie, ako vyzerá vojna? Štedrý deň s brigádou Azov v zóne smrti",
-      "url": "https://dennikn.sk/6464708/ak-je-toto-primerie-ako-vyzera-vojna-stedry-den-s-brigadou-azov-v-zone-smrti/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6464708-1.mp3",
-      "published": "2026-12-26T10:49:56+00:00",
-      "published_day": "2026-12-26",
+      "title": "Alena Heribanová: odmietla klamať divákov, dostala stopku. Dnes ju mrzí, kam Slovensko smeruje",
+      "url": "https://dennikn.sk/5727937/alena-heribanova-odmietla-klamat-divakov-dostala-stopku-dnes-ju-mrzi-kam-slovensko-smeruje/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5727937-1.mp3",
+      "published": "2026-12-27T07:00:00+00:00",
+      "published_day": "2026-12-27",
       "categories": [
-        "Svet",
-        "Vojna na Ukrajine"
+        "Slovensko",
+        "Rozhovory"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T19:53:05.852322+00:00"
+      "first_seen": "2026-12-27T15:49:50.317683+00:00",
+      "last_seen": "2026-12-27T15:49:50.317683+00:00"
     },
     {
-      "title": "Ultrabežkyňa o zime v Tatrách: Keď je najhoršie, vytiahnem kyslé pásiky, hodí sa aj lezecká páska",
-      "url": "https://dennikn.sk/5909360/ultrabezkyna-o-zime-v-tatrach-ked-je-najhorsie-vytiahnem-kysle-pasiky-hodi-sa-aj-lezecka-paska/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5909360-1.mp3",
-      "published": "2026-12-26T06:37:57+00:00",
-      "published_day": "2026-12-26",
+      "title": "Ráno s NHL: Slafkovský sa zranil. Nemec zabral v kľúčovej chvíli, má totiž šancu, o akej sníval",
+      "url": "https://dennikn.sk/6465253/rano-s-nhl-slafkovsky-sa-zranil-nemec-zabral-v-klucovej-chvili-ma-totiz-sancu-o-akej-snival/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6465253-1.mp3",
+      "published": "2026-12-27T06:57:11+00:00",
+      "published_day": "2026-12-27",
       "categories": [
         "Šport a pohyb",
-        "Trailový beh",
-        "Turistika a outdoor"
+        "Hokej",
+        "Juraj Slafkovský",
+        "NHL",
+        "Ráno s NHL",
+        "Šimon Nemec"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T19:53:05.852322+00:00"
+      "first_seen": "2026-12-27T15:49:50.317683+00:00",
+      "last_seen": "2026-12-27T15:49:50.317683+00:00"
     },
     {
-      "title": "Režisér Jaro Vojtek: To, že dnes nepijem, považujem za zázrak",
-      "url": "https://dennikn.sk/5911236/reziser-jaro-vojtek-to-ze-dnes-nepijem-povazujem-za-zazrak/",
-      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5911236-1.mp3",
-      "published": "2026-12-26T05:30:00+00:00",
-      "published_day": "2026-12-26",
+      "title": "Keby sme to nastavili správne, naše deti by sa chceli hýbať. Nóri nerobia nič mimoriadne, ale vedia, čo je dôležité",
+      "url": "https://dennikn.sk/5910616/keby-sme-to-robili-spravne-nase-deti-by-sa-chceli-hybat-nori-nerobia-nic-mimoriadne-ale-vedia-co-je-dolezite/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-5910616-1.mp3",
+      "published": "2026-12-27T06:07:32+00:00",
+      "published_day": "2026-12-27",
       "categories": [
-        "Kultúra",
-        "Rodina a vzťahy",
-        "Slovensko",
-        "Alkoholizmus",
-        "Duševné zdravie",
-        "Ficova vláda",
-        "Filmy",
-        "Mladí",
-        "Rozhovory",
-        "Zdravotníctvo",
-        "Životy mužov"
+        "Šport a pohyb"
       ],
       "feed_url": "https://dennikn.sk/feed/",
-      "first_seen": "2026-12-26T15:29:06.590217+00:00",
-      "last_seen": "2026-12-26T19:53:05.852322+00:00"
+      "first_seen": "2026-12-27T15:49:50.317683+00:00",
+      "last_seen": "2026-12-27T15:49:50.317683+00:00"
     }
   ]
 }
