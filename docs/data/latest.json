@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:50:56.362420+00:00",
+  "generated_at": "2026-12-27T20:19:21.808613+00:00",
   "sources": [
     "https://dennikn.sk/feed/",
     "https://dennikn.sk/slovensko/feed/",
@@ -22,8 +22,8 @@
     "https://dennikn.sk/veda/feed",
     "https://dennikn.sk/sport/feed"
   ],
-  "count": 7,
-  "total_count": 5643,
+  "count": 8,
+  "total_count": 5644,
   "latest_day": "2026-12-27",
   "categories": [
     "1. svetová vojna",
@@ -826,6 +826,19 @@
   ],
   "articles": [
     {
+      "title": "Súd zablokoval podozrivé prevody lesov v Poloninách. Kedysi ich skonfiškovali nemeckým šľachticom, teraz o ne môže prísť štát",
+      "url": "https://dennikn.sk/6460431/sud-zablokoval-podozrive-prevody-lesov-v-poloninach-kedysi-ich-skonfiskovali-nemeckym-slachticom-teraz-o-ne-moze-prist-stat/",
+      "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460431-1.mp3",
+      "published": "2026-12-27T16:54:07+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Slovensko"
+      ],
+      "feed_url": "https://dennikn.sk/feed/",
+      "first_seen": "2026-12-27T20:18:13.651027+00:00",
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
+    },
+    {
       "title": "Čo v roku 2026 najviac počúvali Jana Kirschner, Martin Valihora, Vec, Katarína Máliková, David Kollar a ďalší hudobníci",
       "url": "https://dennikn.sk/6460036/co-v-roku-2026-najviac-pocuvali-jana-kirschner-martin-valihora-vec-katarina-malikova-david-kollar-a-dalsi-hudobnici/",
       "mp3_url": "https://a-static.projektn.sk/2026/12/neural-audio-elevenlabs-6460036-1.mp3",
@@ -838,7 +851,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-27T15:49:50.317683+00:00",
-      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
     },
     {
       "title": "Malá výprava za hranice jazyka",
@@ -852,7 +865,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-27T15:49:50.317683+00:00",
-      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
     },
     {
       "title": "Fico znovu zamieril do Ruska. Vyzeráme ako zradcovia, hovorí Duleba",
@@ -869,7 +882,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-27T15:49:50.317683+00:00",
-      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
     },
     {
       "title": "Morálny kompas",
@@ -884,7 +897,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-27T15:49:50.317683+00:00",
-      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
     },
     {
       "title": "Alena Heribanová: odmietla klamať divákov, dostala stopku. Dnes ju mrzí, kam Slovensko smeruje",
@@ -898,7 +911,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-27T15:49:50.317683+00:00",
-      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
     },
     {
       "title": "Ráno s NHL: Slafkovský sa zranil. Nemec zabral v kľúčovej chvíli, má totiž šancu, o akej sníval",
@@ -916,7 +929,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-27T15:49:50.317683+00:00",
-      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
     },
     {
       "title": "Keby sme to nastavili správne, naše deti by sa chceli hýbať. Nóri nerobia nič mimoriadne, ale vedia, čo je dôležité",
@@ -929,7 +942,7 @@
       ],
       "feed_url": "https://dennikn.sk/feed/",
       "first_seen": "2026-12-27T15:49:50.317683+00:00",
-      "last_seen": "2026-12-27T15:49:50.317683+00:00"
+      "last_seen": "2026-12-27T20:18:13.651027+00:00"
     }
   ]
 }
